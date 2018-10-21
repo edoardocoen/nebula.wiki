@@ -20,4 +20,4 @@ rm nebula-provider-1.0.0-linux-arm64.tar.bz2-sha256sum.txt</code></pre>
 
 <pre><code>nohup ./nebula-provider daemon &</code></pre>
 
-6. Check if you are online on "storage.samos.io":storage.samos.io
+6. Check if you are online on storage.samos.io
